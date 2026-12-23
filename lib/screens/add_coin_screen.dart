@@ -134,7 +134,7 @@ class _AddCoinScreenState extends State<AddCoinScreen> {
   }
 
   String getUpiString() {
-    return "upi://pay?pa=$_upiId&pn=BattleMaster&am=$_currentAmount&cu=INR";
+    return "upi://pay?pa=$_upiId&pn=BattleMasterOfficial&am=$_currentAmount&cu=INR";
   }
 
   // 🌟 Quick Amount Button Logic

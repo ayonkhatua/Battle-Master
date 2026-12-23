@@ -174,7 +174,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Battle Master',
+      title: 'Battle Master Official',
       theme: ThemeData(
         primarySwatch: Colors.yellow,
         scaffoldBackgroundColor: const Color(0xFF111827),

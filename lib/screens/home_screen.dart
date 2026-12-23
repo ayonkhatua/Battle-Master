@@ -109,7 +109,7 @@ class _HomeScreenState extends State<HomeScreen> {
       int bon = response['bonus'] ?? 0;
 
       return {
-        'username': response['username'] ?? 'Battle Master',
+        'username': response['username'] ?? 'Battle Master Official',
         'wallet_balance': dep + win + bon, // Accurate calculation
         'matches_played': tournaments?.isNotEmpty == true ? tournaments![0]['count'] : 0,
         'total_kills': totalKills,

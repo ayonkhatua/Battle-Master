@@ -1,8 +1,8 @@
-# Battle Master - App Blueprint
+# Battle Master Official - App Blueprint
 
 ## 1. Overview
 
-Battle Master is a mobile gaming application designed for competitive players. It allows users to register, participate in tournaments, and manage their profiles. The app is built with Flutter and uses Supabase for the backend.
+Battle Master Official is a mobile gaming application designed for competitive players. It allows users to register, participate in tournaments, and manage their profiles. The app is built with Flutter and uses Supabase for the backend.
 
 ## 2. Style and Design
 

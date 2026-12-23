@@ -3,11 +3,11 @@ import 'package:flutter/material.dart';
 class FaqScreen extends StatelessWidget {
   const FaqScreen({super.key});
 
-   // FAQ ka Data List (App ka naam 'Battle Master' kar diya hai)
+   // FAQ ka Data List (App ka naam 'Battle Master Official' kar diya hai)
   final List<Map<String, String>> _faqs = const [
     {
-      "question": "Battle Master app kya hai?",
-      "answer": "Battle Master ek premium eSports & gaming platform hai jahan aap matches join karke khel sakte hain aur real cash/coins earn kar sakte hain."
+      "question": "Battle Master Official app kya hai?",
+      "answer": "Battle Master Official ek premium eSports & gaming platform hai jahan aap matches join karke khel sakte hain aur real cash/coins earn kar sakte hain."
     },
     {
       "question": "Main apne account me coins kaise add kar sakta hoon?",

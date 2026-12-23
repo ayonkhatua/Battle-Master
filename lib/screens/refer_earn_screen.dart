@@ -64,7 +64,7 @@ class _ReferEarnScreenState extends State<ReferEarnScreen> {
     if (_referCode.isEmpty) return;
     
     final String shareText = 
-        "🎮 Play Free Fire Tournaments & Earn Real Money on Battle Master!\n\n"
+        "🎮 Play Free Fire Tournaments & Earn Real Money on Battle Master Official!\n\n"
         "🎁 Use my invite link to get 3 COINS Welcome Bonus instantly.\n"
         // 🌟 LINK MEIN ?ref= JOD DIYA HAI
         "Link: $_appBaseLink/?ref=$_referCode\n\n"
