@@ -197,32 +197,38 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
                 // 🌟 Neon Glowing Title (Stacked Text for Neon Effect)
                 FadeTransition(
                   opacity: _textFade,
-                  child: Stack(
-                    children: [
-                      // Text Glow layer
-                      Text(
-                        "BATTLE MASTER",
-                        style: TextStyle(
-                          fontSize: 34,
-                          fontWeight: FontWeight.w900,
-                          letterSpacing: 4.0,
-                          foreground: Paint()
-                            ..style = PaintingStyle.stroke
-                            ..strokeWidth = 4
-                            ..color = const Color(0xFF3B82F6).withOpacity(0.4),
-                        ),
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 20),
+                    child: FittedBox(
+                      fit: BoxFit.scaleDown,
+                      child: Stack(
+                        children: [
+                          // Text Glow layer
+                          Text(
+                            "BATTLE MASTER OFFICIAL",
+                            style: TextStyle(
+                              fontSize: 34,
+                              fontWeight: FontWeight.w900,
+                              letterSpacing: 4.0,
+                              foreground: Paint()
+                                ..style = PaintingStyle.stroke
+                                ..strokeWidth = 4
+                                ..color = const Color(0xFF3B82F6).withOpacity(0.4),
+                            ),
+                          ),
+                          // Main Text Layer
+                          const Text(
+                            "BATTLE MASTER OFFICIAL",
+                            style: TextStyle(
+                              color: Colors.white,
+                              fontSize: 34,
+                              fontWeight: FontWeight.w900,
+                              letterSpacing: 4.0,
+                            ),
+                          ),
+                        ],
                       ),
-                      // Main Text Layer
-                      const Text(
-                        "BATTLE MASTER",
-                        style: TextStyle(
-                          color: Colors.white,
-                          fontSize: 34,
-                          fontWeight: FontWeight.w900,
-                          letterSpacing: 4.0,
-                        ),
-                      ),
-                    ],
+                    ),
                   ),
                 ),
                 

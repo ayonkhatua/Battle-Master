@@ -57,7 +57,7 @@ serve(async (req) => {
       const responseData = await response.json()
       console.log("✅ FCM Response:", responseData)
 
-      return new Response(JSON.stringify({ success: true, message: "Notification Sent to Battle Master players!" }), {
+      return new Response(JSON.stringify({ success: true, message: "Notification Sent to Battle Master Official players!" }), {
         headers: { "Content-Type": "application/json" },
         status: 200,
       })

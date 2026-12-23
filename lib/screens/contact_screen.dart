@@ -166,7 +166,7 @@ class _ContactScreenState extends State<ContactScreen> {
                       children: [
                         Icon(Icons.location_on, color: Colors.white54, size: 24),
                         SizedBox(height: 10),
-                        Text("BATTLE MASTER HQ", style: TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w900, letterSpacing: 1.0)),
+                        Text("BATTLE MASTER OFFICIAL HQ", style: TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w900, letterSpacing: 1.0)),
                         SizedBox(height: 4),
                         Text("Based in India 🇮🇳", style: TextStyle(color: Colors.white54, fontSize: 12)),
                       ],

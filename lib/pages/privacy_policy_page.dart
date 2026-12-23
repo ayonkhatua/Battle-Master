@@ -3,11 +3,11 @@ import 'package:flutter/material.dart';
 class PrivacyPolicyPage extends StatelessWidget {
   const PrivacyPolicyPage({super.key});
 
-  // Policy ka Data List (App ka naam 'Battle Master' kar diya hai)
+  // Policy ka Data List (App ka naam 'Battle Master Official' kar diya hai)
   final List<Map<String, String>> _policies = const [
     {
       "title": "1. Data Collection",
-      "text": "Battle Master sirf wahi data collect karta hai jo aap account create karte waqt dete ho, jaise username, email address, aur phone number."
+      "text": "Battle Master Official sirf wahi data collect karta hai jo aap account create karte waqt dete ho, jaise username, email address, aur phone number."
     },
     {
       "title": "2. Data Usage",

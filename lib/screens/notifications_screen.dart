@@ -24,7 +24,7 @@ import 'package:flutter/material.dart';
           // 🌟 TRUST & SUPPORT BADGE
           _buildNoticeCard(
             title: "100% SAFE & TRUSTED 🛡️",
-            message: "Battle Master is a fully verified and secure platform. Your wallet balance and data are completely safe. If you face any issues with Add Coin or Withdrawals, directly contact our Customer Support from the 'Contact Us' page.",
+            message: "Battle Master Official is a fully verified and secure platform. Your wallet balance and data are completely safe. If you face any issues with Add Coin or Withdrawals, directly contact our Customer Support from the 'Contact Us' page.",
             icon: Icons.verified_user_rounded,
             color: const Color(0xFF10B981), // Green
             isHighlight: true,
